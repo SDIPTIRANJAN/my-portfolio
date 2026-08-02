@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Multiply Table</title>
+</head>
+<body>
+  <h2>Multiply Table</h2>
+  <input type="number" id="numTab" />
+  <button onclick="handleTables()">Click</button>
+  <div id="output"></div>
+  
+  <script>
+    function handleTables() {
+      const num = document.getElementById("numTab").value;
+      const outputDiv = document.getElementById("output");
+      outputDiv.innerHTML = "";
+      let tableHTML = `<h3>Table of ${num}</h3><ul>`;
+      for (let j = 1; j <= 10; j++) {
+        tableHTML += `<li>${num} * ${j} = ${num * j}</li>`;
+      }
+      tableHTML += `</ul>`;
+      outputDiv.innerHTML = tableHTML;
+    }
+  </script>
+</body>
+</html>
